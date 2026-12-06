@@ -186,3 +186,7 @@ NexusBroker, kolektif zekaya inanan açık kaynaklı bir inisiyatiftir. Bu devri
   <b>NexusBroker</b> | <i>Connecting Markets, Automating Trust.</i><br>
   Built with 💻 and 🦾 for the future of trade.
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
